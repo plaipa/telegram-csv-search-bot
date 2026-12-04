@@ -12,6 +12,13 @@
 
 关键词：telegram 机器人、CSV 搜索、搜索 CSV 文件、SQLite 搜索、大型 CSV 文件、全文搜索、python-telegram-bot、自托管。
 
+## 视频教程
+观看完整设置流程，从创建机器人到第一次搜索（2:30）：
+
+[![Telegram CSV 搜索机器人：设置教程](docs/video-tutorial.png)](https://youtu.be/6rb4ZxxzrFY)
+
+更多工具和教程：[Plaipa 的 YouTube 频道](https://www.youtube.com/@PlaipaApps)
+
 ## 功能
 - **监控文件夹：** 把 `.csv`、`.tsv`、`.db`、`.sqlite`、`.sqlite3` 文件放进 `data/`。新文件自动建立索引，修改过的文件重新索引，删除的文件从结果中消失。
 - **超大文件：** CSV 以流方式读取，即使文件超过 3 GB，内存也只占约 250 MB。600 万行的 CSV 约 2.5 分钟建好索引，大多数搜索在 200 毫秒内完成（SQLite FTS5）。
