@@ -12,6 +12,13 @@
 
 Keywords: telegram bot, csv search, sqlite search, search csv in telegram, full-text search, FTS5, large csv files, python-telegram-bot, Persian / Farsi / Hindi / Arabic / Russian / Chinese search.
 
+## Video tutorial
+Watch the full setup, from creating the bot to your first search (2:30):
+
+[![Telegram CSV Search Bot: setup tutorial](docs/video-tutorial.png)](https://youtu.be/6rb4ZxxzrFY)
+
+More tools and tutorials: [Plaipa on YouTube](https://www.youtube.com/@PlaipaApps)
+
 ## Features
 - **Folder watching:** put `.csv`, `.tsv`, `.db`, `.sqlite`, `.sqlite3` files in `data/`. New files are indexed automatically, changed files are re-indexed, deleted files disappear from results.
 - **Huge files:** CSV is streamed, so memory stays around 250 MB even for 3 GB+ files. A 6-million-row CSV indexes in about 2.5 minutes; most searches answer in under 200 ms (SQLite FTS5).
