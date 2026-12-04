@@ -4,6 +4,8 @@
 
 </div>
 
+<p align="center"><img src="docs/logo.png" alt="Telegram CSV &amp; SQLite Search Bot logo" width="140"></p>
+
 <p align="center"><img src="docs/social-preview.png" alt="टेलीग्राम CSV और SQLite सर्च बॉट" width="720"></p>
 
 # टेलीग्राम CSV और SQLite सर्च बॉट
